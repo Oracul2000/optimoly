@@ -6,6 +6,9 @@ dist/
 wheels/
 *.egg-info
 
+# useless
+**/not_implemented_yet/
+
 # Virtual environments
 .venv
 **/venv/

@@ -1,0 +1,27 @@
+# config/base.yaml
+data:
+  start: "2020-01-01"
+  end: "2025-02-01"
+  interval: "1d"
+  ticker: "BTC-USD"
+
+model:
+  window_size: 100
+  horizon: 12
+  threshold: 0.1
+  prob_threshold: 0.60
+  convs: [8, 12, 15, 20, 25]
+
+paths:
+  model: "models/best_macro_cnn.pth"
+  logs: "logs"
+
+secrets:
+  fred_api_key: "e6b8245331efa01fb3eb7638e008b009"
+  telegram_token: "${TELEGRAM_TOKEN}"
+  telegram_chat_id: "${TELEGRAM_CHAT_ID}"
+
+# secrets: &secrets
+#   fred_api_key: "e6b8245331efa01fb3eb7638e008b009"
+#   telegram_token: ""
+#   telegram_chat_id: ""
