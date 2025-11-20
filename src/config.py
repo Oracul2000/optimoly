@@ -6,13 +6,13 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 import yaml
 from typing import Literal
 
-ENV = os.getenv("ENV", "base").lower()
+ENV = os.getenv("ENV", "base_4h").lower()
 
 # === Pydantic модели ===
 class DataConfig(BaseModel):
     start: str
     end: str
-    interval: str = "1d"
+    interval: str = "4h"
     ticker: str = "BTC-USD"
 
 class ModelConfig(BaseModel):
